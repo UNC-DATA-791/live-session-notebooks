@@ -66,8 +66,8 @@ def _(mo):
     |---|---|---|---|---|
     | P-001 | yes | yes | no | not mentioned |
 
-    - LLMs can reliable translate notes to structure data.
-    - Experts curate the the **schema**.
+    - LLMs can reliably translate notes to structured data.
+    - Experts curate the **schema**.
     - The vocabulary is controlled. **"No" and "not mentioned" are different.**
     - Output is checked against human readers. **Precision:** when it says yes, how often is it right? **Recall:** of the true yes cases, how many does it find?
     - MSK-CHORD used rules and trained language models. All had precision and recall above 0.78 ([Jee et al. 2024](https://www.nature.com/articles/s41586-024-08167-5)).
